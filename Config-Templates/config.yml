@@ -1,0 +1,12 @@
+# BEDWARS NEXUS X — INFINITY Core Configuration
+config-version: 1
+default-language: "en"
+server-id: "${NEXUS_SERVER_ID:bedwars-node-1}"
+debug-logging: false
+auto-save-interval-seconds: 120
+match:
+  countdown-seconds: 15
+  max-duration-seconds: 2400
+  sudden-death-seconds: 1800
+  friendly-fire: false
+  reconnect-window-seconds: 120

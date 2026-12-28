@@ -1,0 +1,5 @@
+config-version: 1
+enabled: false
+api-url: "${NEXUS_WEB_API_URL:}"
+api-token: "${NEXUS_WEB_API_TOKEN:}"
+sync-interval-seconds: 15

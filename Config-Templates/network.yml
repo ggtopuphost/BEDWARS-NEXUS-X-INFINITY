@@ -1,0 +1,7 @@
+config-version: 1
+velocity:
+  enabled: false
+  server-name: "${NEXUS_SERVER_NAME:bw-1}"
+  shared-secret: "${NEXUS_BRIDGE_SECRET:}"
+  heartbeat-interval-seconds: 10
+  channel: "nexus:bridge"

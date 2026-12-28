@@ -1,0 +1,11 @@
+services:
+  nexus-web:
+    build: .
+    ports:
+      - "8085:8085"
+    environment:
+      NEXUS_WEB_PORT: "8085"
+      NEXUS_ADMIN_USER: "${NEXUS_ADMIN_USER:-admin}"
+      NEXUS_ADMIN_PASSWORD: "${NEXUS_ADMIN_PASSWORD:?Set NEXUS_ADMIN_PASSWORD}"
+      NEXUS_SESSION_SECRET: "${NEXUS_SESSION_SECRET:?Set NEXUS_SESSION_SECRET}"
+    restart: unless-stopped

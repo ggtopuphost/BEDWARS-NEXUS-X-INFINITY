@@ -1,0 +1,18 @@
+config-version: 1
+types:
+  IRON:
+    material: "IRON_INGOT"
+    interval-ticks: 20
+    max-stack: 48
+  GOLD:
+    material: "GOLD_INGOT"
+    interval-ticks: 160
+    max-stack: 16
+  DIAMOND:
+    material: "DIAMOND"
+    interval-ticks: 600
+    max-stack: 4
+  EMERALD:
+    material: "EMERALD"
+    interval-ticks: 1200
+    max-stack: 2

@@ -1,0 +1,5 @@
+config-version: 1
+auto-discover: true
+addons-directory: "addons"
+isolate-failures: true
+disabled-addons: []

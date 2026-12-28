@@ -1,0 +1,9 @@
+config-version: 1
+default-preset: "classic"
+allow-custom-providers: true
+categories:
+  - "Blocks"
+  - "Melee"
+  - "Armor"
+  - "Utility"
+  - "Upgrades"

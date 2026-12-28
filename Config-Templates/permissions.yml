@@ -1,0 +1,17 @@
+config-version: 1
+roles:
+  admin:
+    permissions:
+      - "nexus.admin"
+      - "nexus.web.manage"
+  moderator:
+    permissions:
+      - "nexus.player.inspect"
+      - "nexus.match.stop"
+      - "nexus.diagnostics"
+  builder:
+    permissions:
+      - "nexus.setup"
+      - "nexus.arena.create"
+      - "nexus.arena.edit"
+      - "nexus.arena.reset"

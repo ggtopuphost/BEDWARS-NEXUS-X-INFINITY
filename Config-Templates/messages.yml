@@ -1,0 +1,7 @@
+config-version: 1
+prefix: "<gradient:#00E5FF:#7C4DFF><bold>[NEXUS]</bold></gradient> "
+no-permission: "<red>You do not have permission: <white><permission></white></red>"
+match-started: "<green>Match <white><match_id></white> has started on <aqua><arena></aqua>!</green>"
+bed-destroyed: "<red><bold>BED DESTROYED!</bold></red> <yellow><team></yellow> bed was destroyed by <white><player></white>!"
+team-eliminated: "<dark_red><bold>TEAM ELIMINATED!</bold></dark_red> <yellow><team></yellow> has been eliminated!"
+victory: "<gold><bold>VICTORY!</bold></gold> Team <yellow><team></yellow> won the match!"

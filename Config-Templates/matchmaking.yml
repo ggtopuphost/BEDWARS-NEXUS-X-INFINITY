@@ -1,0 +1,6 @@
+config-version: 1
+max-elo-spread: 250
+expand-spread-per-second: 15
+region-aware: false
+party-priority-bonus: 10
+reconnect-reservation-seconds: 120

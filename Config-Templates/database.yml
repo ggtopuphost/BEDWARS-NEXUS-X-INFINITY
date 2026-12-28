@@ -1,0 +1,23 @@
+# Database & Caching Configuration (secrets via environment variables!)
+config-version: 1
+engine: "${NEXUS_DB_ENGINE:sqlite}" # sqlite | mysql | mariadb
+sqlite:
+  file: "data/nexus.db"
+mysql:
+  host: "${NEXUS_DB_HOST:localhost}"
+  port: 3306
+  database: "${NEXUS_DB_NAME:bedwars_nexus}"
+  username: "${NEXUS_DB_USER:nexus}"
+  password: "${NEXUS_DB_PASSWORD:}"
+  use-ssl: true
+pool:
+  max-size: 8
+  min-idle: 2
+  connection-timeout-ms: 10000
+redis:
+  enabled: false
+  host: "${NEXUS_REDIS_HOST:localhost}"
+  port: 6379
+  password: "${NEXUS_REDIS_PASSWORD:}"
+  database: 0
+retention-days: 90

@@ -1,0 +1,5 @@
+config-version: 1
+auto-load: true
+default-void-buffer: 8
+max-scan-volume: 500000
+arenas: {}

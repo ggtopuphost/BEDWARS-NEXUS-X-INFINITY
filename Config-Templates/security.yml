@@ -1,0 +1,9 @@
+config-version: 1
+hmac-secret: "${NEXUS_HMAC_SECRET:}"
+audit-logging: true
+antiexploit:
+  auto-punish: false
+  require-admin-review: true
+  movement-threshold: 8.5
+  combat-cps-threshold: 18
+  max-reach-blocks: 3.8

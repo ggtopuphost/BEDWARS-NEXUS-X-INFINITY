@@ -1,0 +1,11 @@
+config-version: 1
+executors:
+  db-threads: 4
+  io-threads: 4
+  compute-threads: 4
+  queue-capacity: 512
+cache:
+  player-max-size: 5000
+  player-ttl-minutes: 15
+generator-consolidation-ticks: 20
+chunk-preload-radius: 3
